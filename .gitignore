@@ -4,3 +4,5 @@ dist.zip
 /dist
 /GeoLite2-City/GeoLite2-City.mmdb
 /ui/dist-bk/
+api/dspace/config/dspace.cfg.bak-cc
+ri-docker-logs.txt

@@ -86,9 +86,6 @@ services:
         solrconfigs: ./api/dspace/solr
     networks:
       dockernet:
-    ports:
-      - published: 8983
-        target: 8983
     stdin_open: true
     tty: true
     restart: unless-stopped
